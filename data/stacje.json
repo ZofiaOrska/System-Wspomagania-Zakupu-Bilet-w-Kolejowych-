@@ -1,0 +1,2692 @@
+{
+ "Aleksandrów Kujawski": {
+  "kod": 5021,
+  "eva": 5100339,
+  "grm": 5100001
+ },
+ "Andrychów": {
+  "kod": 4021,
+  "eva": 5100340,
+  "grm": 5100846
+ },
+ "Augustów": {
+  "kod": 1,
+  "eva": 5100089,
+  "grm": 5100783
+ },
+ "Babiak": {
+  "kod": 5023,
+  "eva": 5100351,
+  "grm": 5100364
+ },
+ "Babimost": {
+  "kod": 7022,
+  "eva": 5100492,
+  "grm": 5100709
+ },
+ "Baranówka": {
+  "kod": 3026,
+  "eva": 5100465,
+  "grm": 5101211
+ },
+ "Będzin Miasto": {
+  "kod": 4031,
+  "eva": 5100493,
+  "grm": 5100764
+ },
+ "Bełchów": {
+  "kod": 1038,
+  "eva": 5100411,
+  "grm": 5100572
+ },
+ "Bełżec": {
+  "kod": 2,
+  "eva": 5100668,
+  "grm": 5100986
+ },
+ "Biała Piska": {
+  "kod": 1041,
+  "eva": 5100447,
+  "grm": 5101066
+ },
+ "Biała Podlaska": {
+  "kod": 3,
+  "eva": 5100086,
+  "grm": 5100003
+ },
+ "Białogard": {
+  "kod": 4,
+  "eva": 5100001,
+  "grm": 5100004
+ },
+ "Białystok": {
+  "kod": 6,
+  "eva": 5100002,
+  "grm": 5100005
+ },
+ "Białystok Zielone Wzgórza": {
+  "kod": 6623,
+  "eva": 5100583,
+  "grm": 5101183
+ },
+ "Biecz": {
+  "kod": 3035,
+  "eva": 5100436,
+  "grm": 5100707
+ },
+ "Bielsko-Biała Główna": {
+  "kod": 7,
+  "eva": 5100316,
+  "grm": 5100006
+ },
+ "Bielsk Podlaski": {
+  "kod": 8,
+  "eva": 5100539,
+  "grm": 5101101
+ },
+ "Biłgoraj": {
+  "kod": 2029,
+  "eva": 5100438,
+  "grm": 5100828
+ },
+ "Bobowa Miasto": {
+  "kod": 3037,
+  "eva": 5100509,
+  "grm": 5100995
+ },
+ "Bochnia": {
+  "kod": 9,
+  "eva": 5100227,
+  "grm": 5100029
+ },
+ "Bogoniowice Ciężkowice": {
+  "kod": 3039,
+  "eva": 5100393,
+  "grm": 5100589
+ },
+ "Bolesławiec": {
+  "kod": 10,
+  "eva": 5100079,
+  "grm": 5100010
+ },
+ "Braniewo": {
+  "kod": 405,
+  "eva": 5100302,
+  "grm": 5100299
+ },
+ "Brodnica": {
+  "kod": 5052,
+  "eva": 5100401,
+  "grm": 5100293
+ },
+ "Brzeg": {
+  "kod": 11,
+  "eva": 5100003,
+  "grm": 5100007
+ },
+ "Brzeg Dolny": {
+  "kod": 12,
+  "eva": 5100004,
+  "grm": 5100032
+ },
+ "Brzesko Okocim": {
+  "kod": 3043,
+  "eva": 5100671,
+  "grm": 5100786
+ },
+ "Brzozowica": {
+  "kod": 1067,
+  "eva": 5100667,
+  "grm": 5100369
+ },
+ "Byczyna Kluczborska": {
+  "kod": 6067,
+  "eva": 5100643,
+  "grm": 5100591
+ },
+ "Bydgoszcz Główna": {
+  "kod": 14,
+  "eva": 5100005,
+  "grm": 5100008
+ },
+ "Bydgoszcz Leśna": {
+  "kod": 5075,
+  "eva": 5100647,
+  "grm": 5100153
+ },
+ "Bydgoszcz Wschód": {
+  "kod": 501,
+  "eva": 5100648,
+  "grm": 5100432
+ },
+ "Bystrzyca Kłodzka": {
+  "kod": 6070,
+  "eva": 5100656,
+  "grm": 5100028
+ },
+ "Bytom": {
+  "kod": 15,
+  "eva": 5100006,
+  "grm": 5100009
+ },
+ "Chabówka": {
+  "kod": 3047,
+  "eva": 5100091,
+  "grm": 5100154
+ },
+ "Chabówka Stadion": {
+  "kod": 6653,
+  "eva": 5100093,
+  "grm": 5101191
+ },
+ "Chałupki": {
+  "kod": 278,
+  "eva": 5100708,
+  "grm": 5100200
+ },
+ "Chałupy": {
+  "kod": 5084,
+  "eva": 5100686,
+  "grm": 5100325
+ },
+ "Chełm": {
+  "kod": 16,
+  "eva": 5100303,
+  "grm": 5100013
+ },
+ "Chełm Miasto": {
+  "kod": 2045,
+  "eva": 5100768,
+  "grm": 5100717
+ },
+ "Chełmża": {
+  "kod": 5089,
+  "eva": 5100761,
+  "grm": 5101207
+ },
+ "Chociwel": {
+  "kod": 8063,
+  "eva": 5100796,
+  "grm": 5100820
+ },
+ "Chodzież": {
+  "kod": 17,
+  "eva": 5100092,
+  "grm": 5100320
+ },
+ "Chojna": {
+  "kod": 8064,
+  "eva": 5100720,
+  "grm": 5100321
+ },
+ "Chojnice": {
+  "kod": 18,
+  "eva": 5100304,
+  "grm": 5100155
+ },
+ "Chojnów": {
+  "kod": 902,
+  "eva": 5100793,
+  "grm": 5100845
+ },
+ "Chorzele": {
+  "kod": 1074,
+  "eva": 5100798,
+  "grm": 5101226
+ },
+ "Chorzew Siemkowice": {
+  "kod": 4060,
+  "eva": 5104502,
+  "grm": 5100327
+ },
+ "Chorzów Batory": {
+  "kod": 4061,
+  "eva": 5100786,
+  "grm": 5100362
+ },
+ "Chorzów Miasto": {
+  "kod": 4062,
+  "eva": 5100073,
+  "grm": 5100156
+ },
+ "Choszczno": {
+  "kod": 19,
+  "eva": 5100094,
+  "grm": 5100220
+ },
+ "Chotyłów": {
+  "kod": 1076,
+  "eva": 5100828,
+  "grm": 5100621
+ },
+ "Chrzanów Śródmieście": {
+  "kod": 3054,
+  "eva": 5100819,
+  "grm": 5100593
+ },
+ "Ciechanów": {
+  "kod": 20,
+  "eva": 5100095,
+  "grm": 5100221
+ },
+ "Ciechocinek": {
+  "kod": 21,
+  "eva": 5100734,
+  "grm": 5100012
+ },
+ "Cieszyn": {
+  "kod": 22,
+  "eva": 5100873,
+  "grm": 5101246
+ },
+ "Czarna Białostocka": {
+  "kod": 1091,
+  "eva": 5100853,
+  "grm": 5100788
+ },
+ "Czarna Woda": {
+  "kod": 5098,
+  "eva": 5100864,
+  "grm": 5100594
+ },
+ "Czechowice-Dziedzice": {
+  "kod": 23,
+  "eva": 5100251,
+  "grm": 5100021
+ },
+ "Czeremcha": {
+  "kod": 424,
+  "eva": 5100863,
+  "grm": 5101102
+ },
+ "Czersk": {
+  "kod": 5104,
+  "eva": 5100803,
+  "grm": 5100691
+ },
+ "Częstochowa": {
+  "kod": 26,
+  "eva": 5100007,
+  "grm": 5100014
+ },
+ "Częstochowa Stradom": {
+  "kod": 4085,
+  "eva": 5100235,
+  "grm": 5100222
+ },
+ "Czyżew": {
+  "kod": 28,
+  "eva": 5100097,
+  "grm": 5100789
+ },
+ "Dąbrowa Białostocka": {
+  "kod": 1102,
+  "eva": 5100900,
+  "grm": 5100790
+ },
+ "Dąbrowa Górnicza": {
+  "kod": 30,
+  "eva": 5100250,
+  "grm": 5100340
+ },
+ "Dąbrowa Górnicza Ząbkowice": {
+  "kod": 4095,
+  "eva": 5100098,
+  "grm": 5100189
+ },
+ "Dębica": {
+  "kod": 31,
+  "eva": 5100228,
+  "grm": 5100016
+ },
+ "Dęblin": {
+  "kod": 32,
+  "eva": 5100099,
+  "grm": 5100015
+ },
+ "Dobiegniew": {
+  "kod": 8094,
+  "eva": 5100966,
+  "grm": 5100266
+ },
+ "Dorohusk": {
+  "kod": 706,
+  "eva": 5100974,
+  "grm": 5100223
+ },
+ "Drawsko Pomorskie": {
+  "kod": 8106,
+  "eva": 5100980,
+  "grm": 5101233
+ },
+ "Drzewica": {
+  "kod": 34,
+  "eva": 5100986,
+  "grm": 5100343
+ },
+ "Duszniki-Zdrój": {
+  "kod": 35,
+  "eva": 5100008,
+  "grm": 5100017
+ },
+ "Działdowo": {
+  "kod": 402,
+  "eva": 5100100,
+  "grm": 5100224
+ },
+ "Działoszyn": {
+  "kod": 4100,
+  "eva": 5101023,
+  "grm": 5101251
+ },
+ "Dzierżoniów Śląski": {
+  "kod": 36,
+  "eva": 5101035,
+  "grm": 5100345
+ },
+ "Dziewule": {
+  "kod": 1117,
+  "eva": 5101015,
+  "grm": 5101117
+ },
+ "Elbląg": {
+  "kod": 37,
+  "eva": 5100253,
+  "grm": 5100020
+ },
+ "Ełk": {
+  "kod": 38,
+  "eva": 5100305,
+  "grm": 5100365
+ },
+ "Gardeja": {
+  "kod": 5139,
+  "eva": 5101112,
+  "grm": 5101234
+ },
+ "Gdańsk Główny": {
+  "kod": 40,
+  "eva": 5100009,
+  "grm": 5100022
+ },
+ "Gdańsk Oliwa": {
+  "kod": 5150,
+  "eva": 5101104,
+  "grm": 5100157
+ },
+ "Gdańsk Wrzeszcz": {
+  "kod": 5162,
+  "eva": 5101307,
+  "grm": 5100158
+ },
+ "Gdynia Główna": {
+  "kod": 41,
+  "eva": 5100010,
+  "grm": 5100023
+ },
+ "Giżycko": {
+  "kod": 42,
+  "eva": 5100102,
+  "grm": 5100225
+ },
+ "Gliwice": {
+  "kod": 43,
+  "eva": 5100011,
+  "grm": 5100024
+ },
+ "Głogów": {
+  "kod": 44,
+  "eva": 5100012,
+  "grm": 5100025
+ },
+ "Głogówek": {
+  "kod": 6117,
+  "eva": 5101142,
+  "grm": 5100226
+ },
+ "Głowno": {
+  "kod": 410,
+  "eva": 5100326,
+  "grm": 5101067
+ },
+ "Gniezno": {
+  "kod": 45,
+  "eva": 5100013,
+  "grm": 5100026
+ },
+ "Gogolin": {
+  "kod": 6129,
+  "eva": 5101140,
+  "grm": 5100595
+ },
+ "Goleniów": {
+  "kod": 506,
+  "eva": 5100105,
+  "grm": 5100387
+ },
+ "Goleszów": {
+  "kod": 4109,
+  "eva": 5101277,
+  "grm": 5100377
+ },
+ "Gorlice Zagórzany": {
+  "kod": 3079,
+  "eva": 5101322,
+  "grm": 5100710
+ },
+ "Gorzkowice": {
+  "kod": 1136,
+  "eva": 5101324,
+  "grm": 5100504
+ },
+ "Gorzów Wielkopolski": {
+  "kod": 46,
+  "eva": 5100014,
+  "grm": 5100027
+ },
+ "Gorzów Wielkopolski Wschodni": {
+  "kod": 8122,
+  "eva": 5104796,
+  "grm": 5101012
+ },
+ "Gostynin": {
+  "kod": 1137,
+  "eva": 5101279,
+  "grm": 5101103
+ },
+ "Goszcza": {
+  "kod": 3080,
+  "eva": 5101268,
+  "grm": 5101213
+ },
+ "Grabowno Wielkie": {
+  "kod": 6140,
+  "eva": 5101082,
+  "grm": 5100318
+ },
+ "Grajewo": {
+  "kod": 433,
+  "eva": 5101158,
+  "grm": 5100379
+ },
+ "Grodzisk Mazowiecki": {
+  "kod": 1149,
+  "eva": 5101255,
+  "grm": 5100964
+ },
+ "Grudziądz": {
+  "kod": 48,
+  "eva": 5101296,
+  "grm": 5100159
+ },
+ "Grybów": {
+  "kod": 3085,
+  "eva": 5101264,
+  "grm": 5100382
+ },
+ "Gryfice": {
+  "kod": 8134,
+  "eva": 5100107,
+  "grm": 5100383
+ },
+ "Gryfino": {
+  "kod": 507,
+  "eva": 5100108,
+  "grm": 5100227
+ },
+ "Gryfów Śląski": {
+  "kod": 6147,
+  "eva": 5100109,
+  "grm": 5100384
+ },
+ "Grzmiąca": {
+  "kod": 8136,
+  "eva": 5100110,
+  "grm": 5100385
+ },
+ "Hajnówka": {
+  "kod": 423,
+  "eva": 5101334,
+  "grm": 5101104
+ },
+ "Hel": {
+  "kod": 51,
+  "eva": 5101340,
+  "grm": 5100030
+ },
+ "Herby Nowe": {
+  "kod": 708,
+  "eva": 5100111,
+  "grm": 5100401
+ },
+ "Horyniec-Zdrój": {
+  "kod": 3088,
+  "eva": 5101337,
+  "grm": 5100989
+ },
+ "Hrebenne": {
+  "kod": 3089,
+  "eva": 5101335,
+  "grm": 5100988
+ },
+ "Hrubieszów Miasto": {
+  "kod": 2083,
+  "eva": 5101344,
+  "grm": 5100830
+ },
+ "Hurko": {
+  "kod": 3090,
+  "eva": 5101346,
+  "grm": 5101235
+ },
+ "Iława Główna": {
+  "kod": 53,
+  "eva": 5100075,
+  "grm": 5100161
+ },
+ "Inowrocław": {
+  "kod": 54,
+  "eva": 5100015,
+  "grm": 5100034
+ },
+ "Inowrocław Rąbinek": {
+  "kod": 5230,
+  "eva": 5101362,
+  "grm": 5100597
+ },
+ "Izbica": {
+  "kod": 5231,
+  "eva": 5101366,
+  "grm": 5101062
+ },
+ "Jabłonowo Pomorskie": {
+  "kod": 55,
+  "eva": 5100113,
+  "grm": 5100162
+ },
+ "Janowice Wielkie": {
+  "kod": 6155,
+  "eva": 5101483,
+  "grm": 5100410
+ },
+ "Jarocin": {
+  "kod": 56,
+  "eva": 5100016,
+  "grm": 5100035
+ },
+ "Jarosław": {
+  "kod": 57,
+  "eva": 5100233,
+  "grm": 5100163
+ },
+ "Jasło": {
+  "kod": 58,
+  "eva": 5100306,
+  "grm": 5100164
+ },
+ "Jasło Fabryczne": {
+  "kod": 3058,
+  "eva": 5106544,
+  "grm": 5101228
+ },
+ "Jastarnia": {
+  "kod": 59,
+  "eva": 5101385,
+  "grm": 5100036
+ },
+ "Jastrowie": {
+  "kod": 8145,
+  "eva": 5101471,
+  "grm": 5100412
+ },
+ "Jaworzno Szczakowa": {
+  "kod": 60,
+  "eva": 5100213,
+  "grm": 5100165
+ },
+ "Jaworzyna Śląska": {
+  "kod": 61,
+  "eva": 5100077,
+  "grm": 5100033
+ },
+ "Jedlicze": {
+  "kod": 3098,
+  "eva": 5101396,
+  "grm": 5100414
+ },
+ "Jedlina-Zdrój": {
+  "kod": 62,
+  "eva": 5100114,
+  "grm": 5101192
+ },
+ "Jędrzejów": {
+  "kod": 2096,
+  "eva": 5100115,
+  "grm": 5100416
+ },
+ "Jelcz-Laskowice": {
+  "kod": 6227,
+  "eva": 5102108,
+  "grm": 5101247
+ },
+ "Jelenia Góra Cieplice": {
+  "kod": 6166,
+  "eva": 5100165,
+  "grm": 5100417
+ },
+ "Jelenia Góra": {
+  "kod": 63,
+  "eva": 5100259,
+  "grm": 5100037
+ },
+ "Jeleśnia": {
+  "kod": 4137,
+  "eva": 5101435,
+  "grm": 5101032
+ },
+ "Jurata": {
+  "kod": 64,
+  "eva": 5101478,
+  "grm": 5100038
+ },
+ "Kaliska": {
+  "kod": 5254,
+  "eva": 5101504,
+  "grm": 5100598
+ },
+ "Kalisz": {
+  "kod": 65,
+  "eva": 5100017,
+  "grm": 5100039
+ },
+ "Kalisz Pomorski": {
+  "kod": 66,
+  "eva": 5101519,
+  "grm": 5100529
+ },
+ "Kalwaria Zebrzydowska Lanckorona": {
+  "kod": 709,
+  "eva": 5100118,
+  "grm": 5100440
+ },
+ "Kalwaria Zebrzydowska": {
+  "kod": 3104,
+  "eva": 5101889,
+  "grm": 5100520
+ },
+ "Kamieńczyce": {
+  "kod": 3105,
+  "eva": 5101674,
+  "grm": 5101219
+ },
+ "Kamieniec Ząbkowicki": {
+  "kod": 67,
+  "eva": 5100018,
+  "grm": 5100040
+ },
+ "Kamień Pomorski": {
+  "kod": 68,
+  "eva": 5100247,
+  "grm": 5100166
+ },
+ "Katowice": {
+  "kod": 71,
+  "eva": 5100020,
+  "grm": 5100042
+ },
+ "Katowice Ligota": {
+  "kod": 710,
+  "eva": 5101522,
+  "grm": 5100461
+ },
+ "Kędzierzyn-Koźle": {
+  "kod": 72,
+  "eva": 5100119,
+  "grm": 5100043
+ },
+ "Kępno": {
+  "kod": 903,
+  "eva": 5100023,
+  "grm": 5100045
+ },
+ "Kętrzyn": {
+  "kod": 408,
+  "eva": 5100120,
+  "grm": 5100443
+ },
+ "Kęty": {
+  "kod": 4162,
+  "eva": 5101588,
+  "grm": 5100464
+ },
+ "Kielce Główne": {
+  "kod": 73,
+  "eva": 5100022,
+  "grm": 5100044
+ },
+ "Klimontów": {
+  "kod": 2108,
+  "eva": 5101613,
+  "grm": 5101221
+ },
+ "Kłobuck": {
+  "kod": 4167,
+  "eva": 5101656,
+  "grm": 5100924
+ },
+ "Kłodzko Główne": {
+  "kod": 75,
+  "eva": 5101564,
+  "grm": 5100046
+ },
+ "Kłodzko Miasto": {
+  "kod": 6191,
+  "eva": 5101567,
+  "grm": 5100445
+ },
+ "Kluczbork": {
+  "kod": 74,
+  "eva": 5100236,
+  "grm": 5100229
+ },
+ "Kochanowice": {
+  "kod": 4173,
+  "eva": 5101550,
+  "grm": 5100315
+ },
+ "Kolbuszowa": {
+  "kod": 3118,
+  "eva": 5101540,
+  "grm": 5100467
+ },
+ "Koło": {
+  "kod": 77,
+  "eva": 5100258,
+  "grm": 5100167
+ },
+ "Kołobrzeg": {
+  "kod": 78,
+  "eva": 5100025,
+  "grm": 5100048
+ },
+ "Koluszki": {
+  "kod": 76,
+  "eva": 5100024,
+  "grm": 5100047
+ },
+ "Koniecpol": {
+  "kod": 711,
+  "eva": 5100122,
+  "grm": 5100448
+ },
+ "Konin": {
+  "kod": 79,
+  "eva": 5100026,
+  "grm": 5100049
+ },
+ "Końskie": {
+  "kod": 2114,
+  "eva": 5101783,
+  "grm": 5101240
+ },
+ "Korsze": {
+  "kod": 401,
+  "eva": 5100123,
+  "grm": 5100168
+ },
+ "Kościan": {
+  "kod": 82,
+  "eva": 5100124,
+  "grm": 5100267
+ },
+ "Kostrzyn": {
+  "kod": 80,
+  "eva": 5100214,
+  "grm": 5100169
+ },
+ "Koszalin": {
+  "kod": 81,
+  "eva": 5100027,
+  "grm": 5100050
+ },
+ "Kowalewo Pomorskie": {
+  "kod": 509,
+  "eva": 5100125,
+  "grm": 5100230
+ },
+ "Kozłów": {
+  "kod": 712,
+  "eva": 5101911,
+  "grm": 5100450
+ },
+ "Krajenka": {
+  "kod": 8184,
+  "eva": 5101630,
+  "grm": 5100600
+ },
+ "Kraków Batowice": {
+  "kod": 3122,
+  "eva": 5101756,
+  "grm": 5100522
+ },
+ "Kraków Główny": {
+  "kod": 85,
+  "eva": 5100028,
+  "grm": 5100051
+ },
+ "Kraków Piastów": {
+  "kod": 6702,
+  "eva": 5101779,
+  "grm": 5101209
+ },
+ "Kraków Płaszów": {
+  "kod": 86,
+  "eva": 5100240,
+  "grm": 5100170
+ },
+ "Kraśnik": {
+  "kod": 2121,
+  "eva": 5101576,
+  "grm": 5100861
+ },
+ "Krasnystaw Miasto": {
+  "kod": 2120,
+  "eva": 5101788,
+  "grm": 5101061
+ },
+ "Krosno": {
+  "kod": 87,
+  "eva": 5101770,
+  "grm": 5100231
+ },
+ "Krotoszyn": {
+  "kod": 88,
+  "eva": 5100307,
+  "grm": 5100455
+ },
+ "Krynica-Zdrój": {
+  "kod": 89,
+  "eva": 5100029,
+  "grm": 5100052
+ },
+ "Krzepice": {
+  "kod": 4185,
+  "eva": 5101753,
+  "grm": 5100686
+ },
+ "Krzeszowice": {
+  "kod": 3145,
+  "eva": 5101863,
+  "grm": 5100232
+ },
+ "Krzyż": {
+  "kod": 90,
+  "eva": 5100030,
+  "grm": 5100053
+ },
+ "Kudowa-Zdrój": {
+  "kod": 91,
+  "eva": 5100031,
+  "grm": 5100054
+ },
+ "Kutno": {
+  "kod": 94,
+  "eva": 5100032,
+  "grm": 5100055
+ },
+ "Kuźnia Raciborska": {
+  "kod": 4191,
+  "eva": 5101843,
+  "grm": 5100601
+ },
+ "Kuźnica (Hel)": {
+  "kod": 5319,
+  "eva": 5101827,
+  "grm": 5100460
+ },
+ "Kwidzyn": {
+  "kod": 5321,
+  "eva": 5101850,
+  "grm": 5101181
+ },
+ "Łąg": {
+  "kod": 5360,
+  "eva": 5101919,
+  "grm": 5101107
+ },
+ "Łańcut": {
+  "kod": 107,
+  "eva": 5101932,
+  "grm": 5100480
+ },
+ "Łapy": {
+  "kod": 108,
+  "eva": 5100127,
+  "grm": 5100490
+ },
+ "Łask": {
+  "kod": 1248,
+  "eva": 5101931,
+  "grm": 5100500
+ },
+ "Laskowice Pomorskie": {
+  "kod": 97,
+  "eva": 5100128,
+  "grm": 5100234
+ },
+ "Łeba": {
+  "kod": 109,
+  "eva": 5101977,
+  "grm": 5100068
+ },
+ "Lębork": {
+  "kod": 101,
+  "eva": 5100129,
+  "grm": 5100172
+ },
+ "Łęczyca": {
+  "kod": 1254,
+  "eva": 5101964,
+  "grm": 5100431
+ },
+ "Legionowo": {
+  "kod": 428,
+  "eva": 5101981,
+  "grm": 5100972
+ },
+ "Legnica": {
+  "kod": 99,
+  "eva": 5100035,
+  "grm": 5100061
+ },
+ "Leszno": {
+  "kod": 100,
+  "eva": 5100036,
+  "grm": 5100062
+ },
+ "Leżajsk": {
+  "kod": 3152,
+  "eva": 5101997,
+  "grm": 5100486
+ },
+ "Lipka Krajeńska": {
+  "kod": 8201,
+  "eva": 5102018,
+  "grm": 5101031
+ },
+ "Lipno": {
+  "kod": 5340,
+  "eva": 5102022,
+  "grm": 5101229
+ },
+ "Łobez": {
+  "kod": 8215,
+  "eva": 5100126,
+  "grm": 5100202
+ },
+ "Łochów": {
+  "kod": 1255,
+  "eva": 5102073,
+  "grm": 5100436
+ },
+ "Łódź Chojny": {
+  "kod": 111,
+  "eva": 5100038,
+  "grm": 5100069
+ },
+ "Łódź Fabryczna": {
+  "kod": 112,
+  "eva": 5100317,
+  "grm": 5100070
+ },
+ "Łódź Kaliska": {
+  "kod": 113,
+  "eva": 5100039,
+  "grm": 5100071
+ },
+ "Łódź Widzew": {
+  "kod": 114,
+  "eva": 5101974,
+  "grm": 5100072
+ },
+ "Łódź Żabieniec": {
+  "kod": 1262,
+  "eva": 5102173,
+  "grm": 5100962
+ },
+ "Łomnica-Zdrój": {
+  "kod": 3160,
+  "eva": 5102166,
+  "grm": 5100523
+ },
+ "Łomża": {
+  "kod": 420,
+  "eva": 5102054,
+  "grm": 5101223
+ },
+ "Łowicz Główny": {
+  "kod": 110,
+  "eva": 5100167,
+  "grm": 5100067
+ },
+ "Lubaczów": {
+  "kod": 3156,
+  "eva": 5101939,
+  "grm": 5100990
+ },
+ "Lubań Śląski": {
+  "kod": 102,
+  "eva": 5100224,
+  "grm": 5100063
+ },
+ "Lubartów": {
+  "kod": 2132,
+  "eva": 5101952,
+  "grm": 5100602
+ },
+ "Lubin": {
+  "kod": 279,
+  "eva": 5100308,
+  "grm": 5100064
+ },
+ "Lublin Główny": {
+  "kod": 103,
+  "eva": 5100037,
+  "grm": 5100065
+ },
+ "Lubliniec": {
+  "kod": 104,
+  "eva": 5100237,
+  "grm": 5100066
+ },
+ "Lublin Zachodni": {
+  "kod": 295,
+  "eva": 5104673,
+  "grm": 5101078
+ },
+ "Łuczyce": {
+  "kod": 3163,
+  "eva": 5102124,
+  "grm": 5101212
+ },
+ "Łuków": {
+  "kod": 115,
+  "eva": 5100168,
+  "grm": 5100489
+ },
+ "Maków Podhalański": {
+  "kod": 3166,
+  "eva": 5102179,
+  "grm": 5100235
+ },
+ "Małaszewicze": {
+  "kod": 116,
+  "eva": 5100215,
+  "grm": 5100073
+ },
+ "Malbork": {
+  "kod": 117,
+  "eva": 5100040,
+  "grm": 5100074
+ },
+ "Małkinia": {
+  "kod": 119,
+  "eva": 5100087,
+  "grm": 5100076
+ },
+ "Miechów": {
+  "kod": 3173,
+  "eva": 5100218,
+  "grm": 5100238
+ },
+ "Międzylesie": {
+  "kod": 122,
+  "eva": 5100225,
+  "grm": 5100203
+ },
+ "Międzyrzec Podlaski": {
+  "kod": 125,
+  "eva": 5102249,
+  "grm": 5100510
+ },
+ "Międzyrzecz": {
+  "kod": 7286,
+  "eva": 5102229,
+  "grm": 5101045
+ },
+ "Międzyzdroje": {
+  "kod": 124,
+  "eva": 5100252,
+  "grm": 5100123
+ },
+ "Mielec": {
+  "kod": 3175,
+  "eva": 5102238,
+  "grm": 5100239
+ },
+ "Mieszkowice": {
+  "kod": 8230,
+  "eva": 5102220,
+  "grm": 5100517
+ },
+ "Milicz": {
+  "kod": 6270,
+  "eva": 5102258,
+  "grm": 5101070
+ },
+ "Mińsk Mazowiecki": {
+  "kod": 429,
+  "eva": 5102293,
+  "grm": 5100973
+ },
+ "Mława": {
+  "kod": 422,
+  "eva": 5100219,
+  "grm": 5100513
+ },
+ "Mogilno": {
+  "kod": 126,
+  "eva": 5100220,
+  "grm": 5100081
+ },
+ "Mońki": {
+  "kod": 1287,
+  "eva": 5102308,
+  "grm": 5100241
+ },
+ "Morąg": {
+  "kod": 127,
+  "eva": 5100310,
+  "grm": 5100514
+ },
+ "Mrozy": {
+  "kod": 1293,
+  "eva": 5100174,
+  "grm": 5100509
+ },
+ "Munina": {
+  "kod": 3186,
+  "eva": 5102356,
+  "grm": 5100404
+ },
+ "Muszyna": {
+  "kod": 128,
+  "eva": 5100041,
+  "grm": 5100075
+ },
+ "Muszyna Zdrój": {
+  "kod": 3188,
+  "eva": 5102362,
+  "grm": 5100515
+ },
+ "Mysłowice": {
+  "kod": 4222,
+  "eva": 5100175,
+  "grm": 5100516
+ },
+ "Myszków": {
+  "kod": 4228,
+  "eva": 5102341,
+  "grm": 5100433
+ },
+ "Nakło nad Notecią": {
+  "kod": 512,
+  "eva": 5100254,
+  "grm": 5100174
+ },
+ "Nałęczów": {
+  "kod": 130,
+  "eva": 5100176,
+  "grm": 5100080
+ },
+ "Namysłów": {
+  "kod": 6289,
+  "eva": 5100177,
+  "grm": 5100537
+ },
+ "Nasielsk": {
+  "kod": 131,
+  "eva": 5100178,
+  "grm": 5100530
+ },
+ "Nidzica": {
+  "kod": 418,
+  "eva": 5100248,
+  "grm": 5100531
+ },
+ "Niedźwiedź": {
+  "kod": 3190,
+  "eva": 5102416,
+  "grm": 5101214
+ },
+ "Niemojki": {
+  "kod": 1299,
+  "eva": 5102423,
+  "grm": 5101109
+ },
+ "Nisko": {
+  "kod": 2163,
+  "eva": 5102447,
+  "grm": 5100999
+ },
+ "Nowa Dęba": {
+  "kod": 2167,
+  "eva": 5102407,
+  "grm": 5100539
+ },
+ "Nowa Ruda": {
+  "kod": 132,
+  "eva": 5100179,
+  "grm": 5101193
+ },
+ "Nowa Sarzyna": {
+  "kod": 3195,
+  "eva": 5102484,
+  "grm": 5100870
+ },
+ "Nowa Sól": {
+  "kod": 133,
+  "eva": 5100043,
+  "grm": 5100078
+ },
+ "Nowe Drezdenko": {
+  "kod": 8253,
+  "eva": 5102461,
+  "grm": 5100532
+ },
+ "Nowogard": {
+  "kod": 8257,
+  "eva": 5100180,
+  "grm": 5100538
+ },
+ "Nowy Dwór Mazowiecki": {
+  "kod": 1309,
+  "eva": 5102409,
+  "grm": 5100518
+ },
+ "Nowy Sącz": {
+  "kod": 134,
+  "eva": 5100042,
+  "grm": 5100077
+ },
+ "Nowy Targ": {
+  "kod": 135,
+  "eva": 5100181,
+  "grm": 5100175
+ },
+ "Nowy Tomyśl": {
+  "kod": 7317,
+  "eva": 5102514,
+  "grm": 5100942
+ },
+ "Nurzec": {
+  "kod": 1311,
+  "eva": 5102490,
+  "grm": 5101166
+ },
+ "Nysa": {
+  "kod": 136,
+  "eva": 5100044,
+  "grm": 5100079
+ },
+ "Oborniki Śląskie": {
+  "kod": 6305,
+  "eva": 5100182,
+  "grm": 5100550
+ },
+ "Oborniki Wielkopolskie": {
+  "kod": 7320,
+  "eva": 5100183,
+  "grm": 5100551
+ },
+ "Oborniki Wielkopolskie Miasto": {
+  "kod": 7321,
+  "eva": 5102646,
+  "grm": 5100718
+ },
+ "Oława": {
+  "kod": 6314,
+  "eva": 5102560,
+  "grm": 5100084
+ },
+ "Olecko": {
+  "kod": 414,
+  "eva": 5100184,
+  "grm": 5100559
+ },
+ "Oleśnica": {
+  "kod": 138,
+  "eva": 5100080,
+  "grm": 5100082
+ },
+ "Oleśnica Rataje": {
+  "kod": 6311,
+  "eva": 5100245,
+  "grm": 5100244
+ },
+ "Olesno Śląskie": {
+  "kod": 137,
+  "eva": 5100185,
+  "grm": 5100176
+ },
+ "Olkusz": {
+  "kod": 139,
+  "eva": 5102573,
+  "grm": 5100245
+ },
+ "Olsztynek": {
+  "kod": 5440,
+  "eva": 5102656,
+  "grm": 5100796
+ },
+ "Olsztyn Główny": {
+  "kod": 140,
+  "eva": 5100045,
+  "grm": 5100083
+ },
+ "Olsztyn Zachodni": {
+  "kod": 5442,
+  "eva": 5102650,
+  "grm": 5100553
+ },
+ "Opalenica": {
+  "kod": 7330,
+  "eva": 5102591,
+  "grm": 5100711
+ },
+ "Opoczno": {
+  "kod": 2171,
+  "eva": 5102592,
+  "grm": 5101243
+ },
+ "Opoczno Południe": {
+  "kod": 2172,
+  "eva": 5104744,
+  "grm": 5100719
+ },
+ "Opole Główne": {
+  "kod": 141,
+  "eva": 5100046,
+  "grm": 5100085
+ },
+ "Opole Wschodnie": {
+  "kod": 6319,
+  "eva": 5102587,
+  "grm": 5101160
+ },
+ "Osowiec": {
+  "kod": 1324,
+  "eva": 5102584,
+  "grm": 5100824
+ },
+ "Ostróda": {
+  "kod": 144,
+  "eva": 5100216,
+  "grm": 5100555
+ },
+ "Ostrołęka": {
+  "kod": 142,
+  "eva": 5102624,
+  "grm": 5101225
+ },
+ "Ostrowiec Świętokrzyski": {
+  "kod": 143,
+  "eva": 5102647,
+  "grm": 5100087
+ },
+ "Ostrów Wielkopolski": {
+  "kod": 145,
+  "eva": 5100047,
+  "grm": 5100086
+ },
+ "Ostrzeszów": {
+  "kod": 7338,
+  "eva": 5100223,
+  "grm": 5100557
+ },
+ "Oświęcim": {
+  "kod": 146,
+  "eva": 5100048,
+  "grm": 5100088
+ },
+ "Otmuchów": {
+  "kod": 6327,
+  "eva": 5100187,
+  "grm": 5101110
+ },
+ "Otwock": {
+  "kod": 147,
+  "eva": 5102637,
+  "grm": 5100089
+ },
+ "Ozimek": {
+  "kod": 6329,
+  "eva": 5102652,
+  "grm": 5100558
+ },
+ "Ozorków": {
+  "kod": 1333,
+  "eva": 5102654,
+  "grm": 5100430
+ },
+ "Pabianice": {
+  "kod": 148,
+  "eva": 5100188,
+  "grm": 5100570
+ },
+ "Paczków": {
+  "kod": 6330,
+  "eva": 5102692,
+  "grm": 5101111
+ },
+ "Parczew": {
+  "kod": 1337,
+  "eva": 5102690,
+  "grm": 5100605
+ },
+ "Pasłęk": {
+  "kod": 149,
+  "eva": 5100311,
+  "grm": 5100571
+ },
+ "Pelplin": {
+  "kod": 5468,
+  "eva": 5102724,
+  "grm": 5100435
+ },
+ "Piaseczno": {
+  "kod": 430,
+  "eva": 5102694,
+  "grm": 5100519
+ },
+ "Piechowice": {
+  "kod": 6339,
+  "eva": 5102759,
+  "grm": 5100573
+ },
+ "Pieńsk": {
+  "kod": 6343,
+  "eva": 5102756,
+  "grm": 5101071
+ },
+ "Piła Główna": {
+  "kod": 151,
+  "eva": 5100049,
+  "grm": 5100091
+ },
+ "Pilawa": {
+  "kod": 150,
+  "eva": 5100189,
+  "grm": 5100574
+ },
+ "Piława Górna": {
+  "kod": 6349,
+  "eva": 5102743,
+  "grm": 5101237
+ },
+ "Pionki Zachodnie": {
+  "kod": 152,
+  "eva": 5102775,
+  "grm": 5100575
+ },
+ "Piotrków Kujawski": {
+  "kod": 5481,
+  "eva": 5102768,
+  "grm": 5100879
+ },
+ "Piotrków Trybunalski": {
+  "kod": 153,
+  "eva": 5100190,
+  "grm": 5100092
+ },
+ "Pisz": {
+  "kod": 436,
+  "eva": 5100191,
+  "grm": 5100800
+ },
+ "Piwniczna-Zdrój": {
+  "kod": 3216,
+  "eva": 5102976,
+  "grm": 5100576
+ },
+ "Pleszew": {
+  "kod": 155,
+  "eva": 5100192,
+  "grm": 5100577
+ },
+ "Płock": {
+  "kod": 156,
+  "eva": 5102795,
+  "grm": 5100578
+ },
+ "Płock Radziwie": {
+  "kod": 280,
+  "eva": 5102809,
+  "grm": 5101165
+ },
+ "Płoty": {
+  "kod": 8276,
+  "eva": 5100193,
+  "grm": 5100587
+ },
+ "Podłęże": {
+  "kod": 3222,
+  "eva": 5102715,
+  "grm": 5100408
+ },
+ "Polanica-Zdrój": {
+  "kod": 157,
+  "eva": 5100050,
+  "grm": 5100093
+ },
+ "Poronin": {
+  "kod": 3225,
+  "eva": 5102891,
+  "grm": 5100580
+ },
+ "Poznań Główny": {
+  "kod": 159,
+  "eva": 5100081,
+  "grm": 5100177
+ },
+ "Prabuty": {
+  "kod": 160,
+  "eva": 5100194,
+  "grm": 5100246
+ },
+ "Prudnik": {
+  "kod": 161,
+  "eva": 5100051,
+  "grm": 5100095
+ },
+ "Pruszcz Gdański": {
+  "kod": 515,
+  "eva": 5102942,
+  "grm": 5100918
+ },
+ "Pruszcz Pomorski": {
+  "kod": 5501,
+  "eva": 0,
+  "grm": 5101250
+ },
+ "Przemyśl Główny": {
+  "kod": 162,
+  "eva": 5100234,
+  "grm": 5100096
+ },
+ "Przemyśl Zasanie": {
+  "kod": 3232,
+  "eva": 5102825,
+  "grm": 5100582
+ },
+ "Przeworsk": {
+  "kod": 163,
+  "eva": 5100195,
+  "grm": 5100178
+ },
+ "Przysucha": {
+  "kod": 164,
+  "eva": 5103008,
+  "grm": 5100247
+ },
+ "Pstroszyce": {
+  "kod": 3069,
+  "eva": 5100914,
+  "grm": 5101220
+ },
+ "Pszczyna": {
+  "kod": 165,
+  "eva": 5102920,
+  "grm": 5100248
+ },
+ "Puck": {
+  "kod": 5507,
+  "eva": 5102936,
+  "grm": 5100584
+ },
+ "Puławy Miasto": {
+  "kod": 166,
+  "eva": 5102947,
+  "grm": 5100098
+ },
+ "Pyrzowice Lotnisko": {
+  "kod": 6659,
+  "eva": 5104701,
+  "grm": 5101194
+ },
+ "Racibórz": {
+  "kod": 167,
+  "eva": 5100263,
+  "grm": 5100100
+ },
+ "Radom Główny": {
+  "kod": 169,
+  "eva": 5100052,
+  "grm": 5100101
+ },
+ "Radomsko": {
+  "kod": 170,
+  "eva": 5100088,
+  "grm": 5100102
+ },
+ "Radymno": {
+  "kod": 3245,
+  "eva": 5103068,
+  "grm": 5100909
+ },
+ "Radzionków": {
+  "kod": 4057,
+  "eva": 5100657,
+  "grm": 5101231
+ },
+ "Radzyń Podlaski": {
+  "kod": 1385,
+  "eva": 5103029,
+  "grm": 5101015
+ },
+ "Rawicz": {
+  "kod": 171,
+  "eva": 5100202,
+  "grm": 5100268
+ },
+ "Recz Pomorski": {
+  "kod": 8306,
+  "eva": 5103091,
+  "grm": 5101011
+ },
+ "Rejowiec": {
+  "kod": 173,
+  "eva": 5103079,
+  "grm": 5100623
+ },
+ "Rogów": {
+  "kod": 1393,
+  "eva": 5103098,
+  "grm": 5100566
+ },
+ "Rogoźno Wielkopolskie": {
+  "kod": 517,
+  "eva": 5100203,
+  "grm": 5100613
+ },
+ "Ropczyce": {
+  "kod": 3252,
+  "eva": 5103157,
+  "grm": 5100911
+ },
+ "Ruciane-Nida": {
+  "kod": 435,
+  "eva": 5100204,
+  "grm": 5100801
+ },
+ "Rudnik nad Sanem": {
+  "kod": 2203,
+  "eva": 5103112,
+  "grm": 5100890
+ },
+ "Rumia": {
+  "kod": 5538,
+  "eva": 5103186,
+  "grm": 5100813
+ },
+ "Runowo Pomorskie": {
+  "kod": 174,
+  "eva": 5100207,
+  "grm": 5100615
+ },
+ "Rybnik": {
+  "kod": 175,
+  "eva": 5100262,
+  "grm": 5100104
+ },
+ "Rydułtowy": {
+  "kod": 4298,
+  "eva": 5103968,
+  "grm": 5101248
+ },
+ "Rypin": {
+  "kod": 5550,
+  "eva": 5103220,
+  "grm": 5101155
+ },
+ "Rytro": {
+  "kod": 3256,
+  "eva": 5103221,
+  "grm": 5100617
+ },
+ "Rzepin": {
+  "kod": 177,
+  "eva": 5100082,
+  "grm": 5100180
+ },
+ "Rzeszów Główny": {
+  "kod": 178,
+  "eva": 5100229,
+  "grm": 5100103
+ },
+ "Rzeszów Staroniwa": {
+  "kod": 3260,
+  "eva": 5103241,
+  "grm": 5100619
+ },
+ "Sandomierz": {
+  "kod": 179,
+  "eva": 5103500,
+  "grm": 5100641
+ },
+ "Sanok": {
+  "kod": 180,
+  "eva": 5100312,
+  "grm": 5100110
+ },
+ "Sarnaki": {
+  "kod": 1405,
+  "eva": 5103246,
+  "grm": 5101112
+ },
+ "Ścinawa": {
+  "kod": 210,
+  "eva": 5100199,
+  "grm": 5100208
+ },
+ "Sędzisław": {
+  "kod": 6402,
+  "eva": 5103361,
+  "grm": 5100802
+ },
+ "Sędziszów": {
+  "kod": 2212,
+  "eva": 5100208,
+  "grm": 5100269
+ },
+ "Sędziszów Małopolski": {
+  "kod": 3266,
+  "eva": 5103349,
+  "grm": 5100644
+ },
+ "Siedlce": {
+  "kod": 182,
+  "eva": 5100053,
+  "grm": 5100111
+ },
+ "Siemianówka": {
+  "kod": 1410,
+  "eva": 5103407,
+  "grm": 5101244
+ },
+ "Siemiatycze": {
+  "kod": 1411,
+  "eva": 5103355,
+  "grm": 5101113
+ },
+ "Sieradz": {
+  "kod": 183,
+  "eva": 5100054,
+  "grm": 5100112
+ },
+ "Sierpc": {
+  "kod": 184,
+  "eva": 5103410,
+  "grm": 5100646
+ },
+ "Sitno": {
+  "kod": 1415,
+  "eva": 5103414,
+  "grm": 5100426
+ },
+ "Skarżysko-Kamienna": {
+  "kod": 185,
+  "eva": 5100209,
+  "grm": 5100114
+ },
+ "Skawina": {
+  "kod": 3274,
+  "eva": 5100130,
+  "grm": 5100250
+ },
+ "Skierniewice": {
+  "kod": 186,
+  "eva": 5100294,
+  "grm": 5100108
+ },
+ "Skoczów": {
+  "kod": 4305,
+  "eva": 5103315,
+  "grm": 5100648
+ },
+ "Skwierzyna": {
+  "kod": 519,
+  "eva": 5103432,
+  "grm": 5101044
+ },
+ "Sławno": {
+  "kod": 187,
+  "eva": 5100131,
+  "grm": 5100181
+ },
+ "Słomniki": {
+  "kod": 3278,
+  "eva": 5103461,
+  "grm": 5101216
+ },
+ "Słomniki Miasto": {
+  "kod": 3279,
+  "eva": 5103465,
+  "grm": 5101215
+ },
+ "Słupca": {
+  "kod": 7457,
+  "eva": 5103469,
+  "grm": 5100335
+ },
+ "Słupsk": {
+  "kod": 188,
+  "eva": 5100055,
+  "grm": 5100113
+ },
+ "Smętowo": {
+  "kod": 520,
+  "eva": 5103477,
+  "grm": 5101033
+ },
+ "Smroków": {
+  "kod": 3280,
+  "eva": 5103489,
+  "grm": 5101217
+ },
+ "Śniadowo": {
+  "kod": 421,
+  "eva": 5103504,
+  "grm": 5101224
+ },
+ "Sochaczew": {
+  "kod": 701,
+  "eva": 5103525,
+  "grm": 5100803
+ },
+ "Sokółka": {
+  "kod": 189,
+  "eva": 5100132,
+  "grm": 5100251
+ },
+ "Solec Kujawski": {
+  "kod": 5576,
+  "eva": 5103527,
+  "grm": 5100651
+ },
+ "Sopot": {
+  "kod": 190,
+  "eva": 5100056,
+  "grm": 5100115
+ },
+ "Sosnowiec Dańdówka": {
+  "kod": 4310,
+  "eva": 5103320,
+  "grm": 5101208
+ },
+ "Sosnowiec Główny": {
+  "kod": 191,
+  "eva": 5100133,
+  "grm": 5100116
+ },
+ "Sosnowiec Maczki": {
+  "kod": 4313,
+  "eva": 5103609,
+  "grm": 5101232
+ },
+ "Spała": {
+  "kod": 5572,
+  "eva": 5104756,
+  "grm": 5101241
+ },
+ "Spychowo": {
+  "kod": 5582,
+  "eva": 5103565,
+  "grm": 5100804
+ },
+ "Środa Wielkopolska": {
+  "kod": 212,
+  "eva": 5103572,
+  "grm": 5100252
+ },
+ "Stalowa Wola Centrum": {
+  "kod": 2227,
+  "eva": 5103265,
+  "grm": 5100992
+ },
+ "Stalowa Wola Rozwadów": {
+  "kod": 193,
+  "eva": 5100314,
+  "grm": 5100182
+ },
+ "Starachowice Wschodnie": {
+  "kod": 2230,
+  "eva": 5103253,
+  "grm": 5100673
+ },
+ "Stargard": {
+  "kod": 198,
+  "eva": 5100198,
+  "grm": 5100205
+ },
+ "Starogard Gdański": {
+  "kod": 5588,
+  "eva": 5103381,
+  "grm": 5100697
+ },
+ "Stary Sącz": {
+  "kod": 194,
+  "eva": 5103727,
+  "grm": 5100253
+ },
+ "Stróże": {
+  "kod": 195,
+  "eva": 5100139,
+  "grm": 5100109
+ },
+ "Strzelce Opolskie": {
+  "kod": 718,
+  "eva": 5100138,
+  "grm": 5100663
+ },
+ "Strzelin": {
+  "kod": 6436,
+  "eva": 5100076,
+  "grm": 5100118
+ },
+ "Strzyżów nad Wisłokiem": {
+  "kod": 3290,
+  "eva": 5103733,
+  "grm": 5100664
+ },
+ "Sucha Beskidzka": {
+  "kod": 3291,
+  "eva": 5100140,
+  "grm": 5100183
+ },
+ "Sucha Beskidzka Zamek": {
+  "kod": 3392,
+  "eva": 5104705,
+  "grm": 5101023
+ },
+ "Sulechów": {
+  "kod": 196,
+  "eva": 5103656,
+  "grm": 5100184
+ },
+ "Sulejówek Miłosna": {
+  "kod": 1445,
+  "eva": 5103424,
+  "grm": 5101118
+ },
+ "Sumina": {
+  "kod": 4326,
+  "eva": 5103657,
+  "grm": 5101230
+ },
+ "Suwałki": {
+  "kod": 197,
+  "eva": 5100141,
+  "grm": 5100117
+ },
+ "Swarzędz": {
+  "kod": 521,
+  "eva": 5103688,
+  "grm": 5100212
+ },
+ "Świdnica Miasto": {
+  "kod": 213,
+  "eva": 5103327,
+  "grm": 5100665
+ },
+ "Świdnik Miasto": {
+  "kod": 214,
+  "eva": 5103684,
+  "grm": 5100638
+ },
+ "Świdwin": {
+  "kod": 8398,
+  "eva": 5100142,
+  "grm": 5100209
+ },
+ "Świebodzice": {
+  "kod": 6462,
+  "eva": 5103275,
+  "grm": 5100666
+ },
+ "Świebodzin": {
+  "kod": 215,
+  "eva": 5103284,
+  "grm": 5100121
+ },
+ "Świnoujście": {
+  "kod": 217,
+  "eva": 5100059,
+  "grm": 5100122
+ },
+ "Świnoujście Port": {
+  "kod": 8465,
+  "eva": 5103505,
+  "grm": 5100919
+ },
+ "Szamotuły": {
+  "kod": 199,
+  "eva": 5100143,
+  "grm": 5100270
+ },
+ "Szaniawy": {
+  "kod": 1450,
+  "eva": 5103364,
+  "grm": 5100438
+ },
+ "Szczebrzeszyn": {
+  "kod": 6645,
+  "eva": 5103294,
+  "grm": 5101188
+ },
+ "Szczecin Dąbie": {
+  "kod": 200,
+  "eva": 5100144,
+  "grm": 5100206
+ },
+ "Szczecinek": {
+  "kod": 206,
+  "eva": 5100239,
+  "grm": 5100185
+ },
+ "Szczecin Główny": {
+  "kod": 201,
+  "eva": 5100057,
+  "grm": 5100119
+ },
+ "Szczepanowice": {
+  "kod": 3298,
+  "eva": 5103366,
+  "grm": 5101218
+ },
+ "Szczytna": {
+  "kod": 6446,
+  "eva": 5103717,
+  "grm": 5100670
+ },
+ "Szczytno": {
+  "kod": 207,
+  "eva": 5100147,
+  "grm": 5100805
+ },
+ "Szepietowo": {
+  "kod": 208,
+  "eva": 5100148,
+  "grm": 5100806
+ },
+ "Szklarska Poręba Dolna": {
+  "kod": 6450,
+  "eva": 5103601,
+  "grm": 5100671
+ },
+ "Szklarska Poręba Górna": {
+  "kod": 209,
+  "eva": 5100058,
+  "grm": 5100120
+ },
+ "Szklarska Poręba Średnia": {
+  "kod": 6449,
+  "eva": 5103742,
+  "grm": 5100672
+ },
+ "Sztum": {
+  "kod": 5619,
+  "eva": 5103704,
+  "grm": 5101180
+ },
+ "Targowiska": {
+  "kod": 218,
+  "eva": 5103760,
+  "grm": 5100700
+ },
+ "Tarnobrzeg": {
+  "kod": 2263,
+  "eva": 5103757,
+  "grm": 5100257
+ },
+ "Tarnów": {
+  "kod": 220,
+  "eva": 5100230,
+  "grm": 5100126
+ },
+ "Tarnowskie Góry": {
+  "kod": 219,
+  "eva": 5100074,
+  "grm": 5100186
+ },
+ "Tczew": {
+  "kod": 221,
+  "eva": 5100061,
+  "grm": 5100127
+ },
+ "Terespol": {
+  "kod": 222,
+  "eva": 5100084,
+  "grm": 5100132
+ },
+ "Tereszpol Biłgorajski": {
+  "kod": 2266,
+  "eva": 5103777,
+  "grm": 5100840
+ },
+ "Tłuszcz": {
+  "kod": 224,
+  "eva": 5103787,
+  "grm": 5100706
+ },
+ "Tomaszów Mazowiecki": {
+  "kod": 225,
+  "eva": 5100331,
+  "grm": 5100258
+ },
+ "Toruń Główny": {
+  "kod": 226,
+  "eva": 5100062,
+  "grm": 5100128
+ },
+ "Toruń Miasto": {
+  "kod": 5650,
+  "eva": 5103810,
+  "grm": 5100259
+ },
+ "Toruń Wschodni": {
+  "kod": 227,
+  "eva": 5103812,
+  "grm": 5100703
+ },
+ "Trakiszki": {
+  "kod": 415,
+  "eva": 5100301,
+  "grm": 5100705
+ },
+ "Trzcianka": {
+  "kod": 8409,
+  "eva": 5100149,
+  "grm": 5100260
+ },
+ "Trzebiatów": {
+  "kod": 8411,
+  "eva": 5100150,
+  "grm": 5100129
+ },
+ "Trzebinia": {
+  "kod": 228,
+  "eva": 5100072,
+  "grm": 5100187
+ },
+ "Tuchów": {
+  "kod": 3309,
+  "eva": 5103846,
+  "grm": 5100963
+ },
+ "Tuczno Krajeńskie": {
+  "kod": 8414,
+  "eva": 5103786,
+  "grm": 5101000
+ },
+ "Tunel": {
+  "kod": 2270,
+  "eva": 5100151,
+  "grm": 5100698
+ },
+ "Twardogóra": {
+  "kod": 6482,
+  "eva": 5103867,
+  "grm": 5100699
+ },
+ "Tychy": {
+  "kod": 230,
+  "eva": 5100260,
+  "grm": 5100131
+ },
+ "Ustka": {
+  "kod": 232,
+  "eva": 5100063,
+  "grm": 5100133
+ },
+ "Ustronie Morskie": {
+  "kod": 283,
+  "eva": 5100152,
+  "grm": 5100721
+ },
+ "Ustroń Polana": {
+  "kod": 4357,
+  "eva": 5103914,
+  "grm": 5100724
+ },
+ "Ustroń Zdrój": {
+  "kod": 4359,
+  "eva": 5103919,
+  "grm": 5100723
+ },
+ "Wąbrzeźno": {
+  "kod": 5672,
+  "eva": 5103950,
+  "grm": 5100261
+ },
+ "Wadowice": {
+  "kod": 3316,
+  "eva": 5103924,
+  "grm": 5100199
+ },
+ "Wałbrzych Główny": {
+  "kod": 241,
+  "eva": 5100064,
+  "grm": 5100135
+ },
+ "Wałbrzych Miasto": {
+  "kod": 6487,
+  "eva": 5100210,
+  "grm": 5100134
+ },
+ "Wałcz": {
+  "kod": 8423,
+  "eva": 5103967,
+  "grm": 5100528
+ },
+ "Warka": {
+  "kod": 2275,
+  "eva": 5103937,
+  "grm": 5100731
+ },
+ "Warszawa Centralna": {
+  "kod": 242,
+  "eva": 5100065,
+  "grm": 5100136
+ },
+ "Warszawa Gdańska": {
+  "kod": 243,
+  "eva": 5100172,
+  "grm": 5100137
+ },
+ "Warszawa Główna": {
+  "kod": 1477,
+  "eva": 5103999,
+  "grm": 5101150
+ },
+ "Warszawa Młynów": {
+  "kod": 1484,
+  "eva": 5103930,
+  "grm": 5101086
+ },
+ "Warszawa Służewiec": {
+  "kod": 1500,
+  "eva": 5104157,
+  "grm": 5100351
+ },
+ "Warszawa Śródmieście": {
+  "kod": 1502,
+  "eva": 5100246,
+  "grm": 5100319
+ },
+ "Warszawa Ulrychów": {
+  "kod": 6751,
+  "eva": 5104743,
+  "grm": 5101252
+ },
+ "Warszawa Wschodnia": {
+  "kod": 244,
+  "eva": 5100066,
+  "grm": 5100138
+ },
+ "Warszawa Zachodnia": {
+  "kod": 404,
+  "eva": 5100067,
+  "grm": 5100139
+ },
+ "Warszawa Zachodnia P9": {
+  "kod": 1508,
+  "eva": 5104228,
+  "grm": 5101182
+ },
+ "Ważne Młyny": {
+  "kod": 4361,
+  "eva": 5104503,
+  "grm": 5101236
+ },
+ "Węgliniec": {
+  "kod": 235,
+  "eva": 5100068,
+  "grm": 5100140
+ },
+ "Wejherowo": {
+  "kod": 234,
+  "eva": 5100153,
+  "grm": 5100732
+ },
+ "Werbkowice": {
+  "kod": 2278,
+  "eva": 5103975,
+  "grm": 5100841
+ },
+ "Wiekowo": {
+  "kod": 8431,
+  "eva": 5103985,
+  "grm": 5100916
+ },
+ "Wielbark": {
+  "kod": 238,
+  "eva": 5104007,
+  "grm": 5101227
+ },
+ "Wieleń": {
+  "kod": 8435,
+  "eva": 5104011,
+  "grm": 5100750
+ },
+ "Wieliszew": {
+  "kod": 1518,
+  "eva": 5104220,
+  "grm": 5101238
+ },
+ "Wieluń": {
+  "kod": 237,
+  "eva": 5103994,
+  "grm": 5100754
+ },
+ "Wierchomla Wielka": {
+  "kod": 3325,
+  "eva": 5103962,
+  "grm": 5100996
+ },
+ "Wieruszów Miasto": {
+  "kod": 7533,
+  "eva": 5104018,
+  "grm": 5100755
+ },
+ "Wisła Głębce": {
+  "kod": 4369,
+  "eva": 5104152,
+  "grm": 5100736
+ },
+ "Wisła Uzdrowisko": {
+  "kod": 240,
+  "eva": 5104181,
+  "grm": 5100263
+ },
+ "Witnica": {
+  "kod": 8440,
+  "eva": 5100261,
+  "grm": 5100751
+ },
+ "Władysławowo": {
+  "kod": 5694,
+  "eva": 5104061,
+  "grm": 5100141
+ },
+ "Włocławek": {
+  "kod": 245,
+  "eva": 5100315,
+  "grm": 5100142
+ },
+ "Włodawa": {
+  "kod": 2284,
+  "eva": 5104063,
+  "grm": 5101242
+ },
+ "Włoszczowa": {
+  "kod": 2285,
+  "eva": 5100154,
+  "grm": 5100749
+ },
+ "Włoszczowa Północ": {
+  "kod": 2286,
+  "eva": 5104660,
+  "grm": 5100753
+ },
+ "Wodzisław Śląski": {
+  "kod": 4373,
+  "eva": 5104095,
+  "grm": 5100521
+ },
+ "Wolbrom": {
+  "kod": 4379,
+  "eva": 5104062,
+  "grm": 5100752
+ },
+ "Wołomin": {
+  "kod": 1529,
+  "eva": 5104103,
+  "grm": 5101077
+ },
+ "Wołów": {
+  "kod": 247,
+  "eva": 5100155,
+  "grm": 5100210
+ },
+ "Wróblik Szlachecki": {
+  "kod": 3339,
+  "eva": 5103946,
+  "grm": 5100741
+ },
+ "Wrocław Główny": {
+  "kod": 248,
+  "eva": 5100069,
+  "grm": 5100143
+ },
+ "Wrocław Mikołajów": {
+  "kod": 6514,
+  "eva": 5104134,
+  "grm": 5100742
+ },
+ "Wrocław Nadodrze": {
+  "kod": 6516,
+  "eva": 5100255,
+  "grm": 5100144
+ },
+ "Wronki": {
+  "kod": 249,
+  "eva": 5104135,
+  "grm": 5100271
+ },
+ "Września": {
+  "kod": 250,
+  "eva": 5100157,
+  "grm": 5100198
+ },
+ "Wyrzysk Osiek": {
+  "kod": 8447,
+  "eva": 5104210,
+  "grm": 5100716
+ },
+ "Wysoka Kamieńska": {
+  "kod": 526,
+  "eva": 5100221,
+  "grm": 5100145
+ },
+ "Ząbkowice Śląskie": {
+  "kod": 6543,
+  "eva": 5104387,
+  "grm": 5100770
+ },
+ "Zabrze": {
+  "kod": 251,
+  "eva": 5100070,
+  "grm": 5100146
+ },
+ "Zagórz": {
+  "kod": 252,
+  "eva": 5104314,
+  "grm": 5100191
+ },
+ "Zajezierze koło Dęblina": {
+  "kod": 2299,
+  "eva": 0,
+  "grm": 5101249
+ },
+ "Zaklików": {
+  "kod": 2300,
+  "eva": 5104337,
+  "grm": 5100897
+ },
+ "Zakopane": {
+  "kod": 253,
+  "eva": 5100158,
+  "grm": 5100192
+ },
+ "Zamość": {
+  "kod": 254,
+  "eva": 5104366,
+  "grm": 5100147
+ },
+ "Zamość Starówka": {
+  "kod": 275,
+  "eva": 5104752,
+  "grm": 5101002
+ },
+ "Zamość Wschód": {
+  "kod": 276,
+  "eva": 5104753,
+  "grm": 5101003
+ },
+ "Zarszyn": {
+  "kod": 3348,
+  "eva": 5104386,
+  "grm": 5100772
+ },
+ "Zastów": {
+  "kod": 3349,
+  "eva": 5104252,
+  "grm": 5101210
+ },
+ "Zator Park Rozrywki": {
+  "kod": 6585,
+  "eva": 5104256,
+  "grm": 5101197
+ },
+ "Zawada": {
+  "kod": 257,
+  "eva": 5104255,
+  "grm": 5100843
+ },
+ "Zawiercie": {
+  "kod": 258,
+  "eva": 5100212,
+  "grm": 5100195
+ },
+ "Zbąszyń": {
+  "kod": 7559,
+  "eva": 5104258,
+  "grm": 5100193
+ },
+ "Zbąszynek": {
+  "kod": 259,
+  "eva": 5100071,
+  "grm": 5100148
+ },
+ "Zduńska Wola": {
+  "kod": 260,
+  "eva": 5100231,
+  "grm": 5100773
+ },
+ "Zduńska Wola Karsznice": {
+  "kod": 261,
+  "eva": 5100160,
+  "grm": 5100194
+ },
+ "Zdzieszowice": {
+  "kod": 4395,
+  "eva": 5104277,
+  "grm": 5100781
+ },
+ "Zebrzydowice": {
+  "kod": 262,
+  "eva": 5100264,
+  "grm": 5100149
+ },
+ "Żegiestów-Zdrój": {
+  "kod": 271,
+  "eva": 5104304,
+  "grm": 5100774
+ },
+ "Zegrze Południowe": {
+  "kod": 1553,
+  "eva": 5104290,
+  "grm": 5101239
+ },
+ "Zgierz": {
+  "kod": 702,
+  "eva": 5104308,
+  "grm": 5100775
+ },
+ "Zgorzelec": {
+  "kod": 264,
+  "eva": 5100085,
+  "grm": 5100151
+ },
+ "Zgorzelec Miasto": {
+  "kod": 266,
+  "eva": 5100232,
+  "grm": 5100196
+ },
+ "Ziębice": {
+  "kod": 6550,
+  "eva": 5100162,
+  "grm": 5100776
+ },
+ "Zielona Góra Główna": {
+  "kod": 267,
+  "eva": 5100222,
+  "grm": 5100150
+ },
+ "Zielonka": {
+  "kod": 427,
+  "eva": 5104322,
+  "grm": 5101245
+ },
+ "Złotów": {
+  "kod": 8456,
+  "eva": 5104356,
+  "grm": 5101004
+ },
+ "Żmigród": {
+  "kod": 6557,
+  "eva": 5104359,
+  "grm": 5100777
+ },
+ "Żory": {
+  "kod": 719,
+  "eva": 5104369,
+  "grm": 5100905
+ },
+ "Żurawica Rozrządowa": {
+  "kod": 3359,
+  "eva": 5104391,
+  "grm": 5100778
+ },
+ "Zwardoń": {
+  "kod": 4397,
+  "eva": 5104398,
+  "grm": 5100265
+ },
+ "Zwierzyn": {
+  "kod": 8365,
+  "eva": 5100137,
+  "grm": 5100662
+ },
+ "Zwierzyniec": {
+  "kod": 2307,
+  "eva": 5104403,
+  "grm": 5100844
+ },
+ "Żychlin": {
+  "kod": 1564,
+  "eva": 5104413,
+  "grm": 5100767
+ },
+ "Żyrardów": {
+  "kod": 1566,
+  "eva": 5104415,
+  "grm": 5100811
+ },
+ "Żywiec": {
+  "kod": 4400,
+  "eva": 5104418,
+  "grm": 5100782
+ }
+}

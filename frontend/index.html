@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>System wspomagania zakupu biletów</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="glowna">
+  <main>
+    <h1>Wyszukiwarka połączeń</h1>
+    <form id="formularz" autocomplete="off" novalidate>
+      <div class="pole">
+        <label for="od">Stacja początkowa</label>
+        <div class="combo"><input id="od" placeholder="Wybierz" autocomplete="off"></div>
+      </div>
+      <button type="button" id="zamien" class="zamien" title="Zamień stacje miejscami" aria-label="Zamień stacje miejscami">&#8644;</button>
+      <div class="pole">
+        <label for="do">Stacja końcowa</label>
+        <div class="combo"><input id="do" placeholder="Wybierz" autocomplete="off"></div>
+      </div>
+      <div class="pole">
+        <label for="data">Data</label>
+        <input id="data" type="date" required>
+      </div>
+      <div class="pole">
+        <label for="godzina">Godzina odjazdu</label>
+        <input id="godzina" type="time" value="08:00" required>
+      </div>
+      <button type="submit" class="szukaj">Szukaj</button>
+    </form>
+
+    <p id="komunikat" role="status"></p>
+    <section id="intro" class="intro">
+      <h2>Znajdź miejsce siedzące na całej trasie</h2>
+      <p>Brak wolnego miejsca na Twoją trasę? Złożymy dla Ciebie przejazd z kilku miejsc! Wybierz swój pociąg i ciesz się komfortem podróży! </p>
+      <p style="font-size: 15px;">*Aplikacja obsługuje pociągi Intercity kategorii IC i TLK, z wyłączeniem kursów bez graficznego rozkładu miejsc w wagonach na stronie przewoźnika</p>
+    </section>
+
+    <section id="wyniki" hidden>
+      <div class="pasek-dni">
+        <button id="dzien-wstecz" class="dzien lewy" type="button"></button>
+        <h2 id="naglowek-dnia"></h2>
+        <button id="dzien-naprzod" class="dzien prawy" type="button"></button>
+      </div>
+      <button id="wczesniejsze" class="nawigacja" type="button">Wyświetl wcześniejsze połączenia</button>
+      <p id="brak"></p>
+      <div id="kafelki"></div>
+      <button id="pozniejsze" class="nawigacja" type="button">Wyświetl późniejsze połączenia</button>
+    </section>
+  </main>
+    <div class="ladowanie" id="szukam" hidden>
+    <div class="kolo"></div>
+    <p>Szukam połączeń…</p>
+  </div>
+  <script src="/static/app.js"></script>
+  <script>
+    // opis aplikacji znika po kliknieciu Szukaj
+    document.getElementById("formularz").addEventListener("submit", function () {
+      var intro = document.getElementById("intro");
+      if (!intro) return;
+      intro.classList.add("znika");
+      setTimeout(function () { intro.remove(); }, 400);
+    });
+    // zamiana stacji poczatkowej i koncowej
+    document.getElementById("zamien").addEventListener("click", function () {
+      var od = document.getElementById("od"), dok = document.getElementById("do");
+      var t = od.value; od.value = dok.value; dok.value = t;
+    });
+  </script>
+</body>
+</html>

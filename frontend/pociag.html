@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Szczegóły połączenia</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="pociag">
+  <header class="p-nag">
+    <svg class="p-pociag" viewBox="0 0 760 100" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M770 92 H168 C146 92 136 86 138 78 C128 78 124 72 130 66 C150 58 172 40 192 22 C204 10 222 6 246 6 H770"/>
+      <path d="M176 56 C186 44 198 34 210 30 H226 V54 Z"/>
+      <rect x="250" y="28" width="42" height="26" rx="5"/><rect x="310" y="28" width="42" height="26" rx="5"/><rect x="370" y="28" width="42" height="26" rx="5"/>
+      <rect x="430" y="28" width="42" height="26" rx="5"/><rect x="490" y="28" width="42" height="26" rx="5"/><rect x="550" y="28" width="42" height="26" rx="5"/>
+      <rect x="610" y="28" width="42" height="26" rx="5"/><rect x="670" y="28" width="42" height="26" rx="5"/><rect x="730" y="28" width="42" height="26" rx="5"/>
+    </svg>
+    <a href="javascript:history.back()" id="powrot">← Wróć do wyszukiwania</a>
+    <h1 id="tytul"></h1>
+    <p id="podtytul"></p>
+  </header>
+  <main class="p-glowna">
+    <section class="p-lewy" id="lewy">
+      <h2 class="p-pt">Przebieg trasy</h2>
+      <p id="wczytywanie">Wczytuję trasę…</p>
+      <div id="stacje"></div>
+    </section>
+    <section class="p-prawy" id="prawy">
+      <p id="blad" class="p-msg p-no" hidden></p>
+      <div class="p-pasek">
+        <h3>Wybierz preferowaną klasę:</h3>
+        <label class="p-cb"><input type="checkbox" id="k1"><i></i>klasa 1</label>
+        <label class="p-cb"><input type="checkbox" id="k2"><i></i>klasa 2</label>
+        <button id="szukaj" class="p-znajdz" disabled>Znajdź</button>
+      </div>
+      <div id="wynik" aria-live="polite"></div>
+    </section>
+  </main>
+  <div class="p-ov" id="okno" hidden>
+    <div class="p-modal" role="dialog" aria-modal="true" aria-labelledby="okno-t">
+      <h4 id="okno-t">Uwaga!</h4>
+      <p>Weryfikacja polega na sztucznej próbie wystawienia biletu w systemie przewoźnika. Wiąże się to z tymczasową rezerwacją i zablokowaniem kupna tego biletu na około 15 minut dla wszystkich pasażerów. Jeśli jest to ostatni dostępny bilet w puli może się to wiązać z koniecznością odczekania 15 minut przed zakupem.</p>
+      <button class="p-btn" id="okno-tak">Sprawdź mimo to</button>
+      <button class="p-btn" id="okno-nie">Anuluj</button>
+    </div>
+  </div>
+    <div class="p-ov" id="okno-klasa" hidden>
+    <div class="p-modal" role="dialog" aria-modal="true" aria-labelledby="okno-klasa-t">
+      <h4 id="okno-klasa-t">Uwaga!</h4>
+      <p>Brak wyboru klasy oznacza, że system weźmie pod uwagę miejsca z obu klas.</p>
+      <button class="p-btn" id="okno-klasa-ok">OK</button>
+      <button class="p-btn" id="okno-klasa-nie">Anuluj</button>
+    </div>
+  </div>
+    <div class="p-ov p-lad" id="okno-wer" hidden>
+    <div class="p-ladbox">
+      <div class="p-spin"></div>
+      <p>Trwa weryfikacja dostępności biletu…</p>
+      <button class="p-btn" id="wer-anuluj">Anuluj</button>
+    </div>
+  </div>
+  <script src="/static/pociag.js"></script>
+</body>
+</html>
